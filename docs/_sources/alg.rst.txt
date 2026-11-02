@@ -868,7 +868,7 @@ Et finalement, voici la requête algébrique complète, utilisant ``V2`` et ``L2
 
 .. math::
 
-     \pi_{nomVoyageur, nomLogement} (\rm{L2}) \Join_{code=codeLogement} \rm{Séjour}) \Join_{idVoyageur=idV} V2)
+     \pi_{nomVoyageur, nomLogement}((\rm{L2} \Join_{code=codeLogement} \rm{Séjour}) \Join_{idVoyageur=idV} V2)
 
 En SQL, il faut tout écrire avec une seule requête. Allons-y
 

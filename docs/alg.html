@@ -1390,7 +1390,7 @@ les futures ambiguités.</p>
 \[L2 := \rho_{nom \to nomLogement} (Logement)\]</div>
 <p>Et finalement, voici la requête algébrique complète, utilisant <code class="docutils literal notranslate"><span class="pre">V2</span></code> et <code class="docutils literal notranslate"><span class="pre">L2</span></code>.</p>
 <div class="math notranslate nohighlight">
-\[\pi_{nomVoyageur, nomLogement} (\rm{L2}) \Join_{code=codeLogement} \rm{Séjour}) \Join_{idVoyageur=idV} V2)\]</div>
+\[\pi_{nomVoyageur, nomLogement}((\rm{L2} \Join_{code=codeLogement} \rm{Séjour}) \Join_{idVoyageur=idV} V2)\]</div>
 <p>En SQL, il faut tout écrire avec une seule requête. Allons-y</p>
 <div class="highlight-sql notranslate"><div class="highlight"><pre><span></span><span class="k">select</span> <span class="n">nomVoyageur</span><span class="p">,</span> <span class="n">nomLogement</span>
 <span class="k">from</span> <span class="p">(</span> <span class="p">(</span><span class="k">select</span> <span class="n">idVoyageur</span> <span class="k">as</span> <span class="n">idV</span><span class="p">,</span> <span class="n">nom</span> <span class="k">as</span> <span class="n">nomVoyageur</span> <span class="k">from</span> <span class="n">Voyageur</span><span class="p">)</span> <span class="k">as</span> <span class="n">V</span>
