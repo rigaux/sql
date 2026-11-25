@@ -81,12 +81,12 @@ def setup(app):
     app.add_config_value('solmetro', '', True)
 
 relationnel='public'
-calcul='private'
-calculTP1='private'
-calculTP2='private'
-algebre='private'
-algTP1='private'
-algTP2='private'
+calcul='public'
+calculTP1='public'
+calculTP2='public'
+algebre='public'
+algTP1='public'
+algTP2='public'
 concexos='private'
 schemas='private'
 transactions='private'
