@@ -1073,7 +1073,7 @@ Ce qui permet de s'autoriser la syntaxe suivante, où le
 Enfin la *différence* permet d'exprimer la *négation*
 et "d'éliminer" des nuplets. Par exemple, voici la requête
 qui sélectionne les logements dont la capacité est
-supérieure à 200 mais qui ne sont *pas* aux Antilles.
+supérieure à 100 mais qui ne sont *pas* en Corse.
 
 .. math::
 
