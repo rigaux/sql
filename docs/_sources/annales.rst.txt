@@ -4,8 +4,6 @@
 Annales des examens
 ###################
 
-
-
 **************************
 Examen blanc, janvier 2019
 **************************
@@ -24,15 +22,14 @@ sont des clés primaires, ceux commençant par **id** sont des clés étrangère
 
 
 Conception (5 points)
-===================== 
+=====================
 
  - Donnez le modèle entité / association correspondant au schéma de notre base.
  - Pensez-vous qu'une association a été réifiée ? Si oui, laquelle ?
  - Donnez la commande de création de la table ``Spectacle`` 
- - On veut qu'un même spectateur puisse avoir au plus un billet pour un spectacle.  
+ - On veut qu'un même spectateur puisse avoir au plus un billet pour un spectacle.
    Quelle dépendance fonctionnelle cela ajoute-t-il ? Que proposez-vous 
    pour en tenir compte dans le schéma ?
-
 
 SQL  (6 points)
 ===============
@@ -996,7 +993,7 @@ base par un schéma entité association.
 
 
 .. _forfait_telephone:
-.. figure:: ../../figures/forfait_telephone.png
+.. figure:: ../figures/forfait_telephone.png
       :width: 80%
       :align: center
    
@@ -1023,7 +1020,7 @@ Questions:
 
 
 		.. _forfait_telephone_final:
-		.. figure:: ../../figures/forfait_telephone_final.png
+		.. figure:: ../figures/forfait_telephone_final.png
 			:width: 80%
 			:align: center
 		
@@ -2358,7 +2355,7 @@ possible de parcourir une ligne dans les deux sens.
     deux sens possibles. 
   - En déduire la requête qui donne les
     deux stations immédiatement connexes à la station République,
-	sur la ligne 'Ligne 8' (c'est son intitulé). 
+    sur la ligne 'Ligne 8' (c'est son intitulé). 
 	
 
      .. ifconfig:: solmetro in ('public')
